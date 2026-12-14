@@ -1,0 +1,8 @@
+num = int(input())
+digit_2 = 0
+
+while num > 0:
+    digit = num % 10
+    print(f"{digit}+{digit_2}", end="+")
+    digit_2 = digit
+    num //= 10
